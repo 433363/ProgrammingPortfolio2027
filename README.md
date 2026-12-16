@@ -7,7 +7,11 @@
 ![Calculator2026](https://github.com/433363/ProgrammingPortfolio2027/blob/main/images/calc2026.png?raw=true)
 
 [Link to Source Code](https://github.com/433363/ProgrammingPortfolio2027/tree/main/src/Calculator)
+### Group Project Joey Jumps
 
+![Calculator2026](https://github.com/433363/ProgrammingPortfolio2027/blob/main/images/calc2026.png?raw=true)
+
+[Link to Source Code](https://github.com/PAPASMURF2011/Group3) 
 ## Overview
 This is an OOP Calculator. This uses Processing for graphics and Java for computer Programming. 
 
