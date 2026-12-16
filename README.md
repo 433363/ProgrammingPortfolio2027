@@ -37,6 +37,13 @@ Buttons 1 and 2 are functional on the keyboard
 ## Project Files
 calculator.pde
 button.pde
+
+## Testing
+6 + 2 = 8 the result shown was 8. 
+
+## Next Step
+Make more keyboard buttons work.
+
 ### Group Project Joey Jumps
 
 ![StartScreen](https://github.com/433363/ProgrammingPortfolio2027/blob/main/images/StartScreenJoeyJumps.png)
@@ -44,9 +51,35 @@ button.pde
 ![GameOverScreen](https://github.com/433363/ProgrammingPortfolio2027/blob/main/images/GameOverScreen.png)
 
 [Link to Source Code](https://github.com/PAPASMURF2011/Group3) 
+## Overview
+This is a jumping game. It uses animations and processing for programming. 
+## Current Status
+Working:
+- Spacebar control
+- jumping
+
+Still in progress:
+- Item shop
+
+## How to Run
+Built with Processing.
+Processing version: Processing Java
+You have to download animation library 
+
+
+## Controls
+Space bar or up arrow key works to make the player jump.
+
+
+## Project Files
+JoeyJumps.pde
+Cloud.pde
+Item.pde
+Obstacle.pde
+Player.pde
+Timer.pde
 
 ## Testing
-6 + 2 = 8 the result shown was 8. 
-
+Tested different speeds to see what was best.
 ## Next Step
-Make more keyboard buttons work.
+Work on the item shop and make more levels to make it harder. 
