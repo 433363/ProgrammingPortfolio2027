@@ -40,7 +40,7 @@ button.pde
 ### Group Project Joey Jumps
 
 ![StartScreen](https://github.com/433363/ProgrammingPortfolio2027/blob/main/images/StartScreenJoeyJumps.png)
-![MainScreen] ()
+![MainScreen](https://github.com/433363/ProgrammingPortfolio2027/blob/main/images/MainScreen.png)
 ![GameOverScreen]()
 
 [Link to Source Code](https://github.com/PAPASMURF2011/Group3) 
