@@ -8,11 +8,7 @@
 ![Calculator2026](https://github.com/433363/ProgrammingPortfolio2027/blob/main/images/calc2026.png?raw=true)
 
 [Link to Source Code](https://github.com/433363/ProgrammingPortfolio2027/tree/main/src/Calculator)
-### Group Project Joey Jumps
 
-![Calculator2026](https://github.com/433363/ProgrammingPortfolio2027/blob/main/images/calc2026.png?raw=true)
-
-[Link to Source Code](https://github.com/PAPASMURF2011/Group3) 
 ## Overview
 This is an OOP Calculator. This uses Processing for graphics and Java for computer Programming. 
 
@@ -41,6 +37,11 @@ Buttons 1 and 2 are functional on the keyboard
 ## Project Files
 calculator.pde
 button.pde
+### Group Project Joey Jumps
+
+![StartScreen]()
+
+[Link to Source Code](https://github.com/PAPASMURF2011/Group3) 
 
 ## Testing
 6 + 2 = 8 the result shown was 8. 
